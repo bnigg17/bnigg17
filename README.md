@@ -36,12 +36,10 @@ Features dynamic scheduling, register renaming, GShare branch prediction, and a
 split load-store queue. Validated against Coremark, AES-SHA, FFT, and more.
 
 ### 🔧 [ProjectObelisk](https://github.com/bnigg17/ProjectObelisk)
-*Written in C — reach out for more details.*
+*AI Object Recognition System.*
 
 ### 🔧 [CS225 Final Project](https://github.com/bnigg17/cs225-final-project)
-*Data structures and algorithms project in C++.*
-
----
+*Data structures and algorithms project utilizing Aiport Data Sets in C++.*
 
 ## Private Projects
 
